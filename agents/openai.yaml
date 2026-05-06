@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trend Site Scout"
+  short_description: "Scout active trends for tool-first SEO site ideas"
+  default_prompt: "Use $trend-site-scout to find active 24-hour trends across default countries and report tool-first SEO site candidates."
